@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Point 5 Hotel in Ogbogu Town, Ogba, Rivers State, Nigeria. Contact our customer service for enquiries and reservations.">
+  <title>Point 5 Hotel | Ogbogu Town, Rivers State</title>
+  <style>
+    :root {
+      --navy: #142b45;
+      --gold: #c69b52;
+      --cream: #f7f5f0;
+      --ink: #263342;
+      --muted: #6c7783;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink); background: var(--white); line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      background: var(--navy); color: white; padding: 9px 6%;
+      display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      font-size: .9rem;
+    }
+    header {
+      background: white; position: sticky; top: 0; z-index: 10;
+      box-shadow: 0 2px 14px #142b4510;
+    }
+    .nav {
+      max-width: 1160px; margin: auto; padding: 16px 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand { color: var(--navy); font-weight: 800; letter-spacing: 1.5px; font-size: 1.25rem; }
+    .brand span { display: block; color: var(--gold); font-size: .65rem; letter-spacing: 3px; }
+    nav { display: flex; align-items: center; gap: 22px; font-size: .92rem; }
+    nav a:hover { color: var(--gold); }
+    .menu-btn { display: none; border: 0; background: none; font-size: 1.6rem; color: var(--navy); }
+    .hero {
+      min-height: 520px; display: grid; place-items: center; text-align: center;
+      padding: 70px 22px; color: white;
+      background: linear-gradient(#0c1c2b99,#0c1c2b99),
+        url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85") center/cover;
+    }
+    .hero-content { max-width: 760px; }
+    .eyebrow { color: #f0d5a5; text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; font-weight: bold; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.7rem); line-height: 1.08; margin: 15px 0; }
+    .hero p { font-size: 1.1rem; max-width: 620px; margin: 0 auto 28px; color: #f2f3f4; }
+    .btn {
+      display: inline-block; border: 0; border-radius: 4px; padding: 13px 22px;
+      background: var(--gold); color: #17283a; font-weight: 700; cursor: pointer;
+    }
+    .btn:hover { filter: brightness(.95); }
+    .btn-outline { background: transparent; border: 1px solid white; color: white; margin-left: 8px; }
+    section { padding: 76px 22px; }
+    .container { max-width: 1100px; margin: auto; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 38px; }
+    .section-head small { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-weight: bold; }
+    h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin: 9px 0 12px; }
+    .section-head p, .muted { color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 42px; align-items: center; }
+    .about-image {
+      min-height: 330px; border-radius: 8px;
+      background: url("https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1100&q=85") center/cover;
+    }
+    .about-copy p { color: var(--muted); }
+    .features { background: var(--cream); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: white; padding: 26px 22px; border-radius: 7px; box-shadow: 0 5px 22px #142b450b; }
+    .icon { font-size: 1.8rem; }
+    .card h3 { color: var(--navy); margin: 10px 0 5px; }
+    .card p { color: var(--muted); margin: 0; font-size: .95rem; }
+    .rooms-note { background: var(--navy); color: white; text-align: center; }
+    .rooms-note h2 { color: white; }
+    .rooms-note p { color: #dce2e8; max-width: 650px; margin: 0 auto 22px; }
+    .media-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .media-card { margin: 0; background: white; border: 1px solid #e8e8e8; border-radius: 9px; overflow: hidden; box-shadow: 0 8px 28px #142b4512; }
+    .media-card img, .media-card video { width: 100%; height: 360px; display: block; object-fit: cover; background: #101820; }
+    .media-card figcaption { padding: 12px 14px; color: var(--navy); font-weight: 700; font-size: .9rem; }
+    .video-card video { object-fit: contain; }
+    @media (max-width: 760px) { .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .media-card img, .media-card video { height: 280px; } }
+    @media (max-width: 460px) { .media-grid { grid-template-columns: 1fr; } .media-card img, .media-card video { height: auto; max-height: 520px; } }
+    .notice { background: #fff7e8; border-left: 4px solid var(--gold); padding: 13px 15px; color: #65502d; font-size: .9rem; margin: 18px 0; }
+    .contact { background: var(--cream); }
+    .contact-box { background: white; border-radius: 8px; padding: 30px; text-align: center; max-width: 700px; margin: auto; }
+    .phone { color: var(--navy); font-size: clamp(1.7rem, 5vw, 2.5rem); font-weight: 800; letter-spacing: 1px; margin: 8px 0 18px; }
+    footer { background: #0e2033; color: #dce2e8; padding: 28px 22px; text-align: center; font-size: .9rem; }
+    footer strong { color: white; }
+    @media (max-width: 760px) {
+      .nav { flex-wrap: wrap; }
+      .menu-btn { display: block; }
+      nav { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 13px; padding: 10px 0 4px; }
+      nav.open { display: flex; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-image { min-height: 250px; }
+      .cards { grid-template-columns: 1fr; }
+      .hero { min-height: 470px; }
+      .btn-outline { margin: 10px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>📍 Ogbogu Town, Ogba, Rivers State, Nigeria</span>
+    <a href="tel:07037945462">Customer service: 07037945462</a>
+  </div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home">POINT 5 HOTEL<span>COMFORT & HOSPITALITY</span></a>
+      <button class="menu-btn" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+      <nav id="mainNav">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#facilities" onclick="closeMenu()">Facilities</a>
+        <a href="#rooms" onclick="closeMenu()">Rooms</a>
+        <a href="#adults" onclick="closeMenu()">Adult Listings</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Welcome to Point 5 Hotel</div>
+        <h1>A comfortable place to relax.</h1>
+        <p>Enjoy a warm welcome at Point 5 Hotel, located in Ogbogu Town, Ogba, Rivers State.</p>
+        <a class="btn" href="#contact">Contact us</a>
+        <a class="btn btn-outline" href="tel:07037945462">Call customer service</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-image" role="img" aria-label="Comfortable hotel room"></div>
+        <div class="about-copy">
+          <small class="eyebrow" style="color:#b48743">About our hotel</small>
+          <h2>Welcome to Point 5 Hotel</h2>
+          <p>Point 5 Hotel is located in Ogbogu Town, Ogba, Rivers State, Nigeria. We want every guest to feel welcome and have a comfortable stay.</p>
+          <p>For room availability, rates, facilities and reservations, please contact our customer service team directly.</p>
+          <a class="btn" href="https://wa.me/2347037945462?text=Hello%20Point%205%20Hotel%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="facilities">
+      <div class="container">
+        <div class="section-head">
+          <small>At Point 5 Hotel</small>
+          <h2>Our hospitality</h2>
+          <p>Contact us to confirm which services and facilities are currently available.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">🛏️</div><h3>Accommodation</h3><p>Ask our team about available rooms and current rates.</p></article>
+          <article class="card"><div class="icon">📞</div><h3>Customer service</h3><p>Speak with our team for enquiries and assistance.</p></article>
+          <article class="card"><div class="icon">📍</div><h3>Our location</h3><p>Find us in Ogbogu Town, Ogba, Rivers State, Nigeria.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms-note" id="rooms">
+      <div class="container">
+        <small class="eyebrow">Rooms & reservations</small>
+        <h2>Looking for a room?</h2>
+        <p>Room categories, prices and availability have not yet been provided. Contact customer service for the latest information before making your visit.</p>
+        <a class="btn" href="https://wa.me/2347037945462?text=Hello%2C%20please%20share%20your%20room%20rates%20and%20availability." target="_blank" rel="noopener">Ask about rooms</a>
+      </div>
+    </section>
+
+    <section id="adults">
+      <div class="container">
+        <div class="section-head">
+          <small>18+ only</small>
+          <h2>Adult Listings</h2>
+          <p>This section is reserved for profiles voluntarily submitted by consenting adults aged 18 or older.</p>
+        </div>
+        <div class="media-grid">
+          <figure class="media-card">
+            <img src="assets/point5-profile.jpg" alt="Photo submitted for adult listings">
+            <figcaption>Profile details pending verification</figcaption>
+          </figure>
+          <figure class="media-card">
+            <img src="assets/adult-photo-2.jpg" alt="Additional photo submitted for adult listings">
+            <figcaption>Profile details pending verification</figcaption>
+          </figure>
+          <figure class="media-card">
+            <img src="assets/adult-photo-3.jpg" alt="Additional photo submitted for adult listings">
+            <figcaption>Profile details pending verification</figcaption>
+          </figure>
+          <figure class="media-card video-card">
+            <video controls preload="metadata" playsinline>
+              <source src="assets/adult-video-1.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <figcaption>Video submitted for adult listings</figcaption>
+          </figure>
+          <figure class="media-card video-card">
+            <video controls preload="metadata" playsinline>
+              <source src="assets/adult-video-2.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <figcaption>Additional video submitted for adult listings</figcaption>
+          </figure>
+        </div>
+        <div class="notice">18+ only. These are submitted media files, not verified availability listings. Before publishing profiles, confirm that every person shown is an adult, has given explicit permission for this website use, and has approved the profile details. Do not add names, contact details or availability without their approval.</div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <small>Get in touch</small>
+          <h2>Contact Point 5 Hotel</h2>
+          <p>Call or message us for enquiries and reservation information.</p>
+        </div>
+        <div class="contact-box">
+          <div>Customer service</div>
+          <div class="phone">07037945462</div>
+          <p class="muted">Ogbogu Town, Ogba, Rivers State, Nigeria</p>
+          <a class="btn" href="tel:07037945462">Call now</a>
+          <a class="btn" href="https://wa.me/2347037945462?text=Hello%20Point%205%20Hotel" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>POINT 5 HOTEL</strong><br>
+    Ogbogu Town, Ogba, Rivers State, Nigeria<br>
+    Customer service: 07037945462<br><br>
+    © <span id="year"></span> Point 5 Hotel. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('mainNav');
+      const button = document.querySelector('.menu-btn');
+      const isOpen = nav.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(isOpen));
+      button.textContent = isOpen ? '×' : '☰';
+    }
+    function closeMenu() {
+      const nav = document.getElementById('mainNav');
+      const button = document.querySelector('.menu-btn');
+      nav.classList.remove('open');
+      button.setAttribute('aria-expanded', 'false');
+      button.textContent = '☰';
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
